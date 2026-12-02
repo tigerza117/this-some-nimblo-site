@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-02T16:27:57.881Z",
+        "reason": "Claude: HTML type matches the Inter Bold 3D wordmark ported from the pmndrs nextjs-prism source the user asked to build on"
+      }
+    ]
+  }
+}
