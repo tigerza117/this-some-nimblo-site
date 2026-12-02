@@ -17,3 +17,8 @@ npm run preview   # serve the production build
 
 - The 3D wordmark font in `src/scene/fonts/Inter_Bold.json` is generated from Inter (SIL Open Font License 1.1).
 - The lens flare textures in `src/scene/textures/lensflare/` come from the original example and are licensed CC BY-NC-SA 3.0 (non-commercial). See `LICENSE.txt` in that folder. Replace them before any commercial use.
+
+## Remotes
+
+- `origin`: main repository
+- `mirror`: public mirror, updated with `git push mirror`
