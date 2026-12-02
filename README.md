@@ -21,4 +21,7 @@ npm run preview   # serve the production build
 ## Remotes
 
 - `origin`: main repository
-- `mirror`: public mirror, updated with `git push mirror`
+- `mirror`: pushes to every mirror at once with `git push mirror`:
+  - GitHub: `tigerza117/this-some-nimblo-site`
+  - GitLab: `tigerza117/my-awesome-site-public`
+  - GitLab: `tigerza117/my-awesome-site-private`
